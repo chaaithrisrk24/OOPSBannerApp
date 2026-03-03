@@ -9,39 +9,62 @@
  */
 public class OOPSBannerApp {
 
-    /**
-     * Main method - Entry point of the Java application
-     * 
-     * @param args Command-line arguments
-     */
+
     public static void main(String[] args) {
 
-        // Line 1
-        System.out.println(
-                "  *****  " + "  *****  " + "  ****** " + "  *****  ");
+        String[] banner = new String[7];
 
-        // Line 2
-        System.out.println(
-                " *     * " + " *     * " + " *     * " + " *     * ");
+        banner[0] = String.join(" ",
+                "  *****  ",
+                "  *****  ",
+                " ******  ",
+                "  *****  "
+        );
 
-        // Line 3
-        System.out.println(
-                " *     * " + " *     * " + " *     * " + " *       ");
+        banner[1] = String.join(" ",
+                " **   ** ",
+                " **   ** ",
+                " **   ** ",
+                " **   ** "
+        );
 
-        // Line 4
-        System.out.println(
-                " *     * " + " *     * " + " ******  " + "  *****  ");
+        banner[2] = String.join(" ",
+                " **   ** ",
+                " **   ** ",
+                " **   ** ",
+                " **      "
+        );
 
-        // Line 5
-        System.out.println(
-                " *     * " + " *     * " + " *       " + "       * ");
+        banner[3] = String.join(" ",
+                " **   ** ",
+                " **   ** ",
+                " ******  ",
+                "  *****  "
+        );
 
-        // Line 6
-        System.out.println(
-                " *     * " + " *     * " + " *       " + " *     * ");
+        banner[4] = String.join(" ",
+                " **   ** ",
+                " **   ** ",
+                " **      ",
+                "       **"
+        );
 
-        // Line 7
-        System.out.println(
-                "  *****  " + "  *****  " + " *       " + "  *****  ");
+        banner[5] = String.join(" ",
+                " **   ** ",
+                " **   ** ",
+                " **      ",
+                " **   ** "
+        );
+
+        banner[6] = String.join(" ",
+                "  *****  ",
+                "  *****  ",
+                " **      ",
+                "  *****  "
+        );
+
+        for (String line : banner) {
+            System.out.println(line);
+        }
     }
 }
